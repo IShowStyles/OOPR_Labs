@@ -1,0 +1,14 @@
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/Lab7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexsandr/Documents/oop-khnu/Lab7/bin/Debug/net10.0/Lab7
+/Users/alexsandr/Documents/oop-khnu/Lab7/bin/Debug/net10.0/Lab7.deps.json
+/Users/alexsandr/Documents/oop-khnu/Lab7/bin/Debug/net10.0/Lab7.runtimeconfig.json
+/Users/alexsandr/Documents/oop-khnu/Lab7/bin/Debug/net10.0/Lab7.dll
+/Users/alexsandr/Documents/oop-khnu/Lab7/bin/Debug/net10.0/Lab7.pdb
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/Lab7.AssemblyInfoInputs.cache
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/Lab7.AssemblyInfo.cs
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/Lab7.csproj.CoreCompileInputs.cache
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/Lab7.dll
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/refint/Lab7.dll
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/Lab7.pdb
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/Lab7.genruntimeconfig.cache
+/Users/alexsandr/Documents/oop-khnu/Lab7/obj/Debug/net10.0/ref/Lab7.dll

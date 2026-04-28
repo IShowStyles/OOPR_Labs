@@ -1,0 +1,14 @@
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/Lab4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexsandr/Documents/oop-khnu/Lab4/bin/Debug/net10.0/Lab4
+/Users/alexsandr/Documents/oop-khnu/Lab4/bin/Debug/net10.0/Lab4.deps.json
+/Users/alexsandr/Documents/oop-khnu/Lab4/bin/Debug/net10.0/Lab4.runtimeconfig.json
+/Users/alexsandr/Documents/oop-khnu/Lab4/bin/Debug/net10.0/Lab4.dll
+/Users/alexsandr/Documents/oop-khnu/Lab4/bin/Debug/net10.0/Lab4.pdb
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/Lab4.AssemblyInfoInputs.cache
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/Lab4.AssemblyInfo.cs
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/Lab4.csproj.CoreCompileInputs.cache
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/Lab4.dll
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/refint/Lab4.dll
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/Lab4.pdb
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/Lab4.genruntimeconfig.cache
+/Users/alexsandr/Documents/oop-khnu/Lab4/obj/Debug/net10.0/ref/Lab4.dll
